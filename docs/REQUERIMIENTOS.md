@@ -1,0 +1,1 @@
+## Funcionales\nRF01 registro y autenticación; RF02 CRUD destinos; RF03 paquetes con varios destinos, fechas, precio y disponibilidad; RF04 reservas; RF05 persistencia e historial.\n## No funcionales\nRNF01 hash bcrypt; RNF02 SQL parametrizado y claves foráneas; RNF03 validación; RNF04 separación por capas; RNF05 transacciones al reservar.\n
