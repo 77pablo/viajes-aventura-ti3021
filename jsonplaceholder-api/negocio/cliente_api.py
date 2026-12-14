@@ -18,7 +18,9 @@ class ClienteAPI:
             raise ErrorAPI("No fue posible conectar con JSONPlaceholder.") from exc
         except requests.HTTPError as exc:
             codigo = exc.response.status_code if exc.response is not None else "?"
-            raise ErrorAPI(f"Error HTTP {codigo}.") from exc
+            if codigo == 404:
+                raise ErrorAPI("No se encontró el recurso solicitado (HTTP 404).") from exc
+            raise ErrorAPI(f"La API respondió con error HTTP {codigo}.") from exc
         except requests.RequestException as exc:
             raise ErrorAPI(f"Error de comunicación: {exc}") from exc
         if respuesta.status_code == 204 or not respuesta.content:

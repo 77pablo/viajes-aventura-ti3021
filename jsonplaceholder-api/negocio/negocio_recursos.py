@@ -20,7 +20,7 @@ class ServicioRecursos:
 
     def actualizar(self, recurso, identificador, datos):
         validar_recurso(recurso)
-        validar_id(identificador)
+        identificador = validar_id(identificador)
         validar_datos(recurso, datos, parcial=True)
         if not datos:
             raise ValueError("Debe indicar al menos un campo para actualizar.")
