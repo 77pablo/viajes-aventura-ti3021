@@ -38,6 +38,6 @@ En desarrollo. Este repositorio corresponde exclusivamente al proyecto Viajes Av
 
 ## Proyecto adicional: API JSONPlaceholder
 
-En la carpeta [jsonplaceholder-api/](./jsonplaceholder-api/) se encuentra un proyecto nuevo e independiente para consumir JSONPlaceholder. Incluye operaciones CRUD (GET, GET por ID, POST, PUT y DELETE) para posts, comments, albums, photos, todos y users, con validaciones, manejo de errores HTTP, menú de consola y pruebas unitarias.
+El proyecto de consumo de la API JSONPlaceholder (evaluación Eva04) vive en su propio repositorio: https://github.com/77pablo/jsonplaceholder-api
 
-Consulta su [README de instalación y ejecución](./jsonplaceholder-api/README.md). Las operaciones de escritura de JSONPlaceholder son simuladas y no persisten cambios.
+Incluye operaciones CRUD (GET, GET por ID, POST, PUT y DELETE) para posts, comments, albums, photos, todos y users, con validaciones, menú de consola y pruebas unitarias. Las operaciones de escritura de JSONPlaceholder son simuladas y no persisten cambios.
