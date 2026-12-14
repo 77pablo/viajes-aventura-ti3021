@@ -34,3 +34,10 @@ Se completará cuando se defina e implemente la configuración de base de datos 
 ## Estado
 
 En desarrollo. Este repositorio corresponde exclusivamente al proyecto Viajes Aventura.
+
+
+## Proyecto adicional: API JSONPlaceholder
+
+En la carpeta [jsonplaceholder-api/](./jsonplaceholder-api/) se encuentra un proyecto nuevo e independiente para consumir JSONPlaceholder. Incluye operaciones CRUD (GET, GET por ID, POST, PUT y DELETE) para posts, comments, albums, photos, todos y users, con validaciones, manejo de errores HTTP, menú de consola y pruebas unitarias.
+
+Consulta su [README de instalación y ejecución](./jsonplaceholder-api/README.md). Las operaciones de escritura de JSONPlaceholder son simuladas y no persisten cambios.
